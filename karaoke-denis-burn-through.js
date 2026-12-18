@@ -17,7 +17,7 @@
  * picked at random each frame) stands on every anchor point of the shape's path.
  * The fetch() of the SVGs needs the page to be served over http, like the .lrc.
  */
-const denisFolder = new URL('', document.currentScript.src).href;
+const denisFolder = new URL('/Denis-karaoke/', document.currentScript.src).href;
 
 Karaoke.plugin('denis-burn-through', function (k, { duration = 900, origin = 'center', flameSize = 700 } = {}) {
 	const frameNames = ['01', '02', '03', '04', '05', '06', '07', '08', '09', '10'];
